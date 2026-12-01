@@ -17,7 +17,7 @@ jxl = ["dep:jxl-oxide"]
 # very slow (minutes) and can panic; webp-rust (a port of libwebp's config) is
 # solid with transparency but a little bigger on opaque pictures.
 oxideav-webp = { version = "0.3", default-features = false }
-webp-rust = "0.3"
+webp-rust = "0.5"
 # The clipboard's "PNG" format (Windows) and the fake clipboard's file.
 png = "0.18"
 # JPEG XL. Floor 0.12.6 (the advisories are fixed there). `moxcms` converts an embedded ICC profile (pure Rust);
