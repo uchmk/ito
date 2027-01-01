@@ -15,8 +15,8 @@ ito-theme = { path = "../ito-theme" }
 # Linux has no child WebView (wry's need GTK): there `EMBEDDED` is false and
 # the app opens the page in the system's browser.
 [target.'cfg(any(windows, target_os = "macos"))'.dependencies]
-wry = { version = "0.57", default-features = false }
+wry = { version = "0.58", default-features = false }
 
 # The window's menu kept out of a lone Alt the page hands on (tsumugi #109).
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+windows = { version = "0.101", features = ["Win32_Foundation", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
